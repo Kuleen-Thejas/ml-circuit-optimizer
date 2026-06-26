@@ -1,0 +1,24 @@
+# LTspice simulation output files
+circuits/*.raw
+circuits/*.op.raw
+circuits/*.log
+circuits/*.net
+
+# Auto-generated netlists (kept separate from hand-drawn schematics)
+circuits/*.sp
+
+# Results folder (generated plots)
+results/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Claude memory (not project code)
+.claude/
